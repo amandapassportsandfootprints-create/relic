@@ -1,0 +1,17 @@
+name: MythicRelics
+version: 1.0.0
+main: com.mythic.relics.MythicRelics
+api-version: '1.21.11'
+description: Mythical relic items that fire colored magic beams.
+commands:
+  relic:
+    description: Give yourself or others a mythical relic.
+    usage: /relic <give|list> [type] [player]
+    permission: mythicrelics.give
+permissions:
+  mythicrelics.give:
+    description: Allows spawning relics.
+    default: op
+  mythicrelics.use:
+    description: Allows using relics.
+    default: true
